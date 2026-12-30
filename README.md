@@ -60,7 +60,7 @@ Designed and developed with an emphasis on user experience, responsive design, a
 
 React · JavaScript · CSS3 · React Flow · Fuse.js · React Router · Vite
 
-[Explore Project Repository](https://github.com/DawsonShaina-FS/missing-investigation-platform)
+[Live Application](https://missing-investigation-platform.vercel.app) | [Source Code](https://github.com/DawsonShaina-FS/missing-investigation-platform)
 
 ## Education & Certifications
 
